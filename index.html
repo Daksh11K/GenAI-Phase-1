@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Health & Self Care Chatbot</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Left Sidebar: Chat History -->
+    <aside class="sidebar left-sidebar" id="left-sidebar">
+      <div class="sidebar-header">
+        <button id="new-chat-btn" class="primary-btn"><i class="fas fa-plus"></i> New Chat</button>
+      </div>
+      <div class="history-list" id="chat-history-list">
+        <!-- Chat history injected here -->
+      </div>
+      <div class="sidebar-footer">
+        <button id="theme-toggle" class="icon-btn" title="Toggle Dark Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button id="mobile-tracker-toggle" class="icon-btn mobile-only"><i class="fas fa-chart-line"></i></button>
+      </div>
+    </aside>
+
+    <!-- Main Chat Area -->
+    <main class="chat-area">
+      <header class="chat-header">
+        <button id="mobile-menu-btn" class="icon-btn mobile-only"><i class="fas fa-bars"></i></button>
+        <h2>Wellness Coach</h2>
+        <div class="header-actions">
+           <!-- Space for other header actions -->
+        </div>
+      </header>
+
+      <div class="chat-window" id="chat-window">
+        <div class="welcome-screen" id="welcome-screen">
+          <div class="welcome-icon">🌱</div>
+          <h1>How can I support your wellness today?</h1>
+          <div class="quick-suggestions" id="quick-suggestions">
+            <button class="suggestion-btn" data-query="Better Sleep">Better Sleep</button>
+            <button class="suggestion-btn" data-query="Stress Relief">Stress Relief</button>
+            <button class="suggestion-btn" data-query="Drink More Water">Drink More Water</button>
+            <button class="suggestion-btn" data-query="Healthy Skin">Healthy Skin</button>
+            <button class="suggestion-btn" data-query="Anxiety Help">Anxiety Help</button>
+            <button class="suggestion-btn" data-query="Weight Loss Habits">Weight Loss Habits</button>
+            <button class="suggestion-btn" data-query="Morning Routine">Morning Routine</button>
+            <button class="suggestion-btn" data-query="Beginner Workout">Beginner Workout</button>
+          </div>
+        </div>
+        
+        <div class="messages-container" id="messages-container" style="display: none;">
+          <!-- Messages will be injected here -->
+        </div>
+
+        <!-- Typing Indicator -->
+        <div class="typing-indicator hidden" id="typing-indicator">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="input-area">
+        <form id="chat-form">
+          <div class="input-wrapper">
+            <input type="text" id="chat-input" placeholder="Ask about sleep, stress, hydration..." autocomplete="off">
+            <button type="submit" id="send-btn" class="send-btn"><i class="fas fa-paper-plane"></i></button>
+          </div>
+        </form>
+        <div class="disclaimer">
+          This chatbot gives general wellness guidance only and is not a substitute for professional medical advice.
+        </div>
+      </div>
+    </main>
+
+    <!-- Right Sidebar: Wellness Tracker -->
+    <aside class="sidebar right-sidebar" id="right-sidebar">
+      <div class="tracker-header">
+        <h3>Daily Wellness</h3>
+        <button id="close-tracker-btn" class="icon-btn mobile-only"><i class="fas fa-times"></i></button>
+      </div>
+      
+      <div class="tracker-section">
+        <h4>Mood Check-In</h4>
+        <div class="mood-btns">
+          <button class="mood-btn" data-mood="good" title="Good">😊</button>
+          <button class="mood-btn" data-mood="okay" title="Okay">😐</button>
+          <button class="mood-btn" data-mood="low" title="Low">😞</button>
+        </div>
+        <p id="mood-feedback" class="feedback-text"></p>
+      </div>
+
+      <div class="tracker-section">
+        <h4>Habit Tracker</h4>
+        <div class="habit-list">
+          <label class="habit-checkbox"><input type="checkbox" data-habit="water"> Drink 2L Water</label>
+          <label class="habit-checkbox"><input type="checkbox" data-habit="workout"> Move/Workout</label>
+          <label class="habit-checkbox"><input type="checkbox" data-habit="sleep"> 7+ Hrs Sleep</label>
+          <label class="habit-checkbox"><input type="checkbox" data-habit="meditation"> Meditate/Breathe</label>
+          <label class="habit-checkbox"><input type="checkbox" data-habit="journal"> Journal</label>
+        </div>
+      </div>
+
+      <div class="tracker-section metrics">
+        <h4>Daily Metrics</h4>
+        <div class="metric-input">
+          <label>Sleep (hrs)</label>
+          <input type="number" id="metric-sleep" min="0" max="24" step="0.5">
+        </div>
+        <div class="metric-input">
+          <label>Water (glasses)</label>
+          <input type="number" id="metric-water" min="0" max="30">
+        </div>
+        <div class="metric-input">
+          <label>Steps</label>
+          <input type="number" id="metric-steps" min="0" step="100">
+        </div>
+        <button id="calc-score-btn" class="secondary-btn">Calculate Score</button>
+        
+        <div id="score-display" class="score-display hidden">
+          <div class="score-circle">
+            <span id="score-value">0</span>
+          </div>
+          <p id="score-message"></p>
+        </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/tracker.js"></script>
+  <script src="js/intentDetector.js"></script>
+  <script src="js/chatEngine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,342 @@
+[
+  {
+    "intent": "hydration",
+    "keywords": ["water", "hydration", "drink water", "dehydration", "thirsty"],
+    "responses": {
+      "short": "Hydration helps energy, focus, skin health, and body temperature regulation.",
+      "points": [
+        "Drink water consistently through the day.",
+        "Increase intake after exercise or heat exposure.",
+        "Watch for dark urine or dry mouth as signs of dehydration."
+      ],
+      "examples": [
+        "Keep a 1-liter bottle at your desk.",
+        "Drink one glass after waking up."
+      ],
+      "dailyTip": "Add a slice of lemon or cucumber if you find plain water boring!"
+    }
+  },
+  {
+    "intent": "sleep_quality",
+    "keywords": ["sleep better", "improve sleep", "insomnia", "can't sleep", "tired", "rest"],
+    "responses": {
+      "short": "High-quality sleep is crucial for physical repair, memory consolidation, and regulating mood.",
+      "points": [
+        "Maintain a consistent sleep schedule even on weekends.",
+        "Ensure your bedroom is dark, cool, and quiet.",
+        "Avoid screens and heavy meals 1 hour before bed."
+      ],
+      "examples": [
+        "Read a physical book instead of scrolling your phone.",
+        "Set your room temperature to around 65°F (18°C)."
+      ],
+      "dailyTip": "Dim the lights in your home 2 hours before your target bedtime to signal your brain to release melatonin."
+    }
+  },
+  {
+    "intent": "stress_relief",
+    "keywords": ["stress", "stressed", "overwhelmed", "reduce stress", "relax", "burnout"],
+    "responses": {
+      "short": "Managing stress prevents chronic cortisol elevation, which can impact immunity, digestion, and mental health.",
+      "points": [
+        "Identify your top stressors and set hard boundaries.",
+        "Practice deep tissue relaxation or breathing exercises.",
+        "Engage in hobbies that require active focus, shifting your mind away from worries."
+      ],
+      "examples": [
+        "Take 5 deep breaths using the 4-7-8 method.",
+        "Step away from your work desk for a 5-minute stretch."
+      ],
+      "dailyTip": "Write down 3 things causing you stress, and cross out the ones you literally cannot control."
+    }
+  },
+  {
+    "intent": "healthy_breakfast",
+    "keywords": ["breakfast", "morning meal", "what to eat in morning", "healthy breakfast"],
+    "responses": {
+      "short": "A nutritious breakfast stabilizes your blood sugar and provides sustained energy for the day.",
+      "points": [
+        "Prioritize protein and fiber over simple sugars.",
+        "Avoid starting the day with high-sugar cereals or pastries.",
+        "Incorporate healthy fats to keep you satiated."
+      ],
+      "examples": [
+        "Oatmeal topped with chia seeds, nuts, and berries.",
+        "Scrambled eggs with a side of spinach and whole wheat toast."
+      ],
+      "dailyTip": "Prep overnight oats the night before so you have no excuse to skip breakfast."
+    }
+  },
+  {
+    "intent": "anxiety_support",
+    "keywords": ["anxiety", "anxious", "panic", "worried", "nervous"],
+    "responses": {
+      "short": "Anxiety is a natural response to perceived threats, but chronic anxiety can exhaust your nervous system.",
+      "points": [
+        "Ground yourself in the present moment by noticing your physical surroundings.",
+        "Limit caffeine intake as it can mimic and amplify physical anxiety symptoms.",
+        "Challenge irrational fears by looking for realistic evidence."
+      ],
+      "examples": [
+        "Use the 5-4-3-2-1 grounding technique (identify 5 things you can see, 4 you can touch, etc).",
+        "Switch from coffee to herbal tea in the afternoon."
+      ],
+      "dailyTip": "When you feel your heart racing, place an ice pack on your chest or splash cold water on your face to trigger the mammalian dive reflex."
+    }
+  },
+  {
+    "intent": "skincare_basics",
+    "keywords": ["skin care", "skincare", "acne", "clear skin", "healthy skin", "face routine"],
+    "responses": {
+      "short": "A good skincare routine protects against environmental damage and maintains the skin's moisture barrier.",
+      "points": [
+        "Cleanse your face daily to remove dirt and excess oils.",
+        "Always wear sunscreen during the day to prevent premature aging and UV damage.",
+        "Moisturize appropriately for your skin type (even oily skin needs moisture)."
+      ],
+      "examples": [
+        "Apply an SPF 30+ every morning before heading out.",
+        "Use a gentle, non-comedogenic cleanser before bed."
+      ],
+      "dailyTip": "Wash your pillowcases weekly to prevent bacteria buildup that can cause breakouts."
+    }
+  },
+  {
+    "intent": "weight_loss_habits",
+    "keywords": ["weight loss", "lose weight", "dieting", "fat loss", "burn fat"],
+    "responses": {
+      "short": "Sustainable weight loss relies on consistent, healthy caloric deficits and metabolic health, not crash diets.",
+      "points": [
+        "Focus on eating whole, unprocessed foods that keep you full longer.",
+        "Incorporate strength training to build muscle, which burns more calories at rest.",
+        "Ensure adequate protein intake to preserve muscle mass while losing fat."
+      ],
+      "examples": [
+        "Swap sugary sodas for sparkling water or unsweetened tea.",
+        "Aim for a modest deficit of 300-500 calories rather than starving yourself."
+      ],
+      "dailyTip": "Eat your vegetables and protein first during a meal; it helps regulate blood sugar spikes and keeps you fuller."
+    }
+  },
+  {
+    "intent": "digestion",
+    "keywords": ["digestion", "bloating", "gut health", "stomach pain", "constipation"],
+    "responses": {
+      "short": "Proper digestion ensures nutrient absorption and prevents discomfort like bloating and constipation.",
+      "points": [
+        "Eat slowly and chew your food thoroughly to aid mechanical digestion.",
+        "Include probiotic rich foods to support a healthy gut microbiome.",
+        "Ensure you are getting enough water alongside your dietary fiber."
+      ],
+      "examples": [
+        "Put your fork down between each bite.",
+        "Include a serving of yogurt, kimchi, or sauerkraut in your diet."
+      ],
+      "dailyTip": "Take a 10-minute leisurely walk after eating a large meal to stimulate digestion."
+    }
+  },
+  {
+    "intent": "immunity",
+    "keywords": ["immunity", "immune system", "get sick", "cold", "flu", "health defense"],
+    "responses": {
+      "short": "Your immune system defends against pathogens; keeping it strong requires holistic lifestyle habits.",
+      "points": [
+        "Ensure you get adequate Vitamin C, D, and Zinc.",
+        "Don't underestimate the power of sleep; immune cells repair overnight.",
+        "Manage chronic stress, which directly suppresses immune function."
+      ],
+      "examples": [
+        "Eat citrus fruits, bell peppers, or spinach for Vitamin C.",
+        "Spend 15 minutes in sunlight daily for natural Vitamin D."
+      ],
+      "dailyTip": "Wash your hands for a full 20 seconds with soap and water after arriving home from public spaces."
+    }
+  },
+  {
+    "intent": "meditation",
+    "keywords": ["meditate", "meditation", "mindfulness", "how to meditate", "zen"],
+    "responses": {
+      "short": "Meditation alters brain structure over time, enhancing focus and decreasing reactivity in the amygdala (the fear center).",
+      "points": [
+        "Start small; even 3 minutes a day is effective.",
+        "It is normal for the mind to wander; the practice is bringing it back.",
+        "Focus on a specific anchor, like your breath or sounds."
+      ],
+      "examples": [
+        "Sit comfortably and simply count your exhales up to 10, then repeat.",
+        "Use a guided meditation app like Headspace or Insight Timer."
+      ],
+      "dailyTip": "Try 'habit stacking': meditate for 2 minutes immediately after you brush your teeth in the morning."
+    }
+  },
+  {
+    "intent": "headaches",
+    "keywords": ["headache", "migraine", "head hurts", "tension"],
+    "responses": {
+      "short": "Headaches are often caused by dehydration, tension, eye strain, or blood sugar drops.",
+      "points": [
+        "Drink a large glass of water immediately; dehydration is a leading cause.",
+        "Check your neck and shoulder posture for physical tension.",
+        "Reduce screen time and lower the brightness of your devices."
+      ],
+      "examples": [
+        "Gently massage your temples and the base of your neck.",
+        "Step into a dark, quiet room for 15 minutes."
+      ],
+      "dailyTip": "Apply a cold compress to your forehead or the back of your neck to constrict blood vessels and reduce throbbing."
+    }
+  },
+  {
+    "intent": "posture",
+    "keywords": ["posture", "back pain", "sit straight", "ergonomics", "neck pain", "slouching"],
+    "responses": {
+      "short": "Good posture aligns your spine, reducing strain on muscles and ligaments while improving breathing.",
+      "points": [
+        "Keep your computer monitor at eye level to prevent looking down constantly.",
+        "Ensure your feet are flat on the floor and your lower back is supported.",
+        "Regularly stretch your chest and strengthen your upper back."
+      ],
+      "examples": [
+        "Do 'chin tucks' to counteract forward head posture.",
+        "Set a timer to check and correct your seating every 30 minutes."
+      ],
+      "dailyTip": "Imagine a string pulling the crown of your head straight up toward the ceiling."
+    }
+  },
+  {
+    "intent": "eye_strain",
+    "keywords": ["eye strain", "eyes hurt", "screen time", "blurry vision", "tired eyes"],
+    "responses": {
+      "short": "Prolonged screen use causes digital eye strain due to reduced blinking and intense focus.",
+      "points": [
+        "Consciously blink more often when looking at screens.",
+        "Adjust room lighting so your screen isn't the only bright light source.",
+        "Use blue light filtering glasses or software, especially at night."
+      ],
+      "examples": [
+        "Use the 20-20-20 rule: Every 20 mins, look 20 feet away for 20 seconds.",
+        "Turn on 'Night Shift' or 'Eye Comfort' mode on your devices."
+      ],
+      "dailyTip": "Rub your palms together until warm, then cup them gently over your closed eyes for 30 seconds."
+    }
+  },
+  {
+    "intent": "burnout",
+    "keywords": ["burnout", "exhausted", "too much work", "unmotivated", "empty"],
+    "responses": {
+      "short": "Burnout is a state of emotional, physical, and mental exhaustion caused by excessive and prolonged stress.",
+      "points": [
+        "You must disconnect completely during your time off.",
+        "Reevaluate your workload and learn to say 'no'.",
+        "Seek support from colleagues, friends, or a therapist."
+      ],
+      "examples": [
+        "Delete work email apps from your phone on weekends.",
+        "Delegate tasks instead of trying to control every outcome."
+      ],
+      "dailyTip": "Schedule 'do nothing' time in your calendar for 30 minutes today and fiercely protect it."
+    }
+  },
+  {
+    "intent": "exercise_beginner",
+    "keywords": ["workout", "exercise", "beginner workout", "start exercising", "gym beginner"],
+    "responses": {
+      "short": "Starting an exercise routine is about building consistency over intensity.",
+      "points": [
+        "Choose an activity you genuinely enjoy so you stick with it.",
+        "Start with 15-20 minute sessions, 3 times a week.",
+        "Focus on form and safety rather than lifting heavy or running fast."
+      ],
+      "examples": [
+        "Follow a 20-minute beginner yoga video on YouTube.",
+        "Go for a brisk walk around your neighborhood."
+      ],
+      "dailyTip": "Lay out your workout clothes the night before to reduce friction in the morning."
+    }
+  },
+  {
+    "intent": "menstrual_health",
+    "keywords": ["period", "menstrual", "cramps", "pms", "cycle"],
+    "responses": {
+      "short": "A healthy menstrual cycle relies on stable hormones, good nutrition, and stress management.",
+      "points": [
+        "Track your cycle to understand your energy patterns and mood shifts.",
+        "Stay hydrated and increase magnesium intake to help reduce cramps.",
+        "Engage in light movement like walking or yoga during painful days."
+      ],
+      "examples": [
+        "Use a heating pad on your lower abdomen to relax tense muscles.",
+        "Eat dark chocolate or spinach for a natural magnesium boost."
+      ],
+      "dailyTip": "Prioritize comfort and extra sleep during the heavy days of your cycle; your body is working hard."
+    }
+  },
+  {
+    "intent": "healthy_snacking",
+    "keywords": ["snacks", "snacking", "healthy snack", "hungry between meals", "munching"],
+    "responses": {
+      "short": "Smart snacking maintains your energy levels and prevents overeating at main meals.",
+      "points": [
+        "Pair a carbohydrate with a protein or fat for sustained energy.",
+        "Avoid keeping highly processed, hyper-palatable snacks in your house.",
+        "Listen to your hunger cues; are you actually hungry or just bored?"
+      ],
+      "examples": [
+        "Apple slices with two tablespoons of peanut butter.",
+        "A handful of unsalted almonds and a piece of string cheese."
+      ],
+      "dailyTip": "If you feel the urge to snack out of boredom, drink a glass of water and wait 10 minutes."
+    }
+  },
+  {
+    "intent": "confidence",
+    "keywords": ["confidence", "self esteem", "insecure", "imposter syndrome", "self doubt"],
+    "responses": {
+      "short": "Confidence is a skill built by keeping promises to yourself and celebrating small wins.",
+      "points": [
+        "Focus on your progress rather than aiming for perfection.",
+        "Reframe negative self-talk into neutral or positive observations.",
+        "Dress for yourself in a way that makes you feel strong and comfortable."
+      ],
+      "examples": [
+        "Write down three things you accomplished today, no matter how small.",
+        "Stand up straight and hold eye contact slightly longer than usual."
+      ],
+      "dailyTip": "List out three of your core strengths and read them out loud to yourself."
+    }
+  },
+  {
+    "intent": "self_love",
+    "keywords": ["self love", "love myself", "self care", "be kind to myself"],
+    "responses": {
+      "short": "Self-love means treating yourself with the same compassion and respect you would offer a good friend.",
+      "points": [
+        "Set healthy boundaries to protect your energy and time.",
+        "Forgive yourself for past mistakes; they were lessons, not life sentences.",
+        "Prioritize activities that truly nourish you, not just numb you."
+      ],
+      "examples": [
+        "Saying 'no' to an invitation when you know you need rest.",
+        "Taking time to cook a nourishing meal just for yourself."
+      ],
+      "dailyTip": "Look in the mirror and give yourself one genuine compliment today."
+    }
+  },
+  {
+    "intent": "morning_routine",
+    "keywords": ["morning routine", "wake up routine", "start the day", "mornings", "early bird"],
+    "responses": {
+      "short": "A structured morning routine sets an intentional tone for the rest of your day.",
+      "points": [
+        "Avoid looking at your phone within the first 30 minutes of waking.",
+        "Incorporate a physical action: stretching, hydrating, or making the bed.",
+        "Keep it simple; a routine you can't maintain is just added stress."
+      ],
+      "examples": [
+        "Make your bed, drink a glass of water, and do 5 minutes of stretching.",
+        "Journal for one page before looking at any emails."
+      ],
+      "dailyTip": "Get sunlight in your eyes within an hour of waking to properly set your circadian rhythm."
+    }
+  }
+]
